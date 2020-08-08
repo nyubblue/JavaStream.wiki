@@ -7,6 +7,6 @@ sample: `List<Integer> intList = intStream.collect(Collectors.toList());`
 2. using `.filter()' Returns a stream consisting of the elements of this stream that matchthe given predicate.
 sample:
 //Filter for female
-(({		List<Person> females = people.stream()}))
-			(({.filter(person -> person.getGender().equals(Gender.FEMALE))}))
-			(({.collect(Collectors.toList());}))
+		`List<Person> females = people.stream()
+			.filter(person -> person.getGender().equals(Gender.FEMALE))
+			.collect(Collectors.toList());`
