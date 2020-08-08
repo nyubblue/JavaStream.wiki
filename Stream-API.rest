@@ -11,4 +11,14 @@ sample:
 		`List<Person> females = people.stream()`
 			`.filter(person -> person.getGender().equals(Gender.FEMALE))`
 			`.collect(Collectors.toList());`
+3. using `.sorted()` Returns a stream consisting of the elements of this stream, sortedaccording to the provided Comparator
+
+sample: 
+		`List<Person> sortedPeople = people.stream()`
+		    `.sorted(Comparator.comparing(Person::getAge).thenComparing(Person::getName, Comparator.reverseOrder()))`
+		    `.collect(Collectors.toList());`
+
+
+
+
 
